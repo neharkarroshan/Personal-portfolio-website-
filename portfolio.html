@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roshan Resume</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(120deg,#1e3c72,#2a5298);
+color:white;
+}
+
+/* Enter Page */
+#enterPage{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+#enterPage h1{
+font-size:50px;
+}
+
+.enterBtn{
+padding:15px 40px;
+font-size:18px;
+background:white;
+color:#1e3c72;
+border:none;
+border-radius:30px;
+cursor:pointer;
+margin-top:20px;
+}
+
+/* Main Page */
+#mainPage{
+display:none;
+}
+
+nav{
+background:black;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-size:18px;
+}
+
+section{
+padding:60px;
+text-align:center;
+}
+
+/* About */
+#about{
+background:#34495e;
+}
+
+/* Skills */
+#skills{
+background:#2c3e50;
+}
+
+.skill{
+margin:10px;
+padding:10px;
+background:white;
+color:black;
+border-radius:20px;
+display:inline-block;
+}
+
+/* Projects */
+#projects{
+background:#1abc9c;
+color:black;
+}
+
+.project{
+background:white;
+padding:20px;
+margin:20px;
+border-radius:10px;
+}
+
+.download{
+background:#1e3c72;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+text-decoration:none;
+}
+
+/* Contact */
+#contact{
+background:#2c3e50;
+}
+
+input,textarea{
+padding:10px;
+margin:10px;
+width:250px;
+border:none;
+border-radius:5px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+background:#1abc9c;
+color:white;
+border-radius:20px;
+}
+
+footer{
+background:black;
+padding:20px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ENTER PAGE -->
+<div id="enterPage">
+<h1>Hello, I am Roshan</h1>
+<p>Welcome to My Resume Website</p>
+<button class="enterBtn" onclick="enterSite()">Enter Resume</button>
+</div>
+
+<!-- MAIN WEBSITE -->
+<div id="mainPage">
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<p>
+My name is Roshan Neharkar. I am passionate about web development and technology.
+I enjoy creating modern websites using HTML, CSS and JavaScript. I am also interested
+in Artificial Intelligence and Machine Learning. I am currently improving my skills
+by building projects and working on internships. My goal is to become a professional
+software developer and create innovative digital solutions.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>My Skills</h2>
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Web Design</div>
+<div class="skill">Basic AI</div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>My Projects</h2>
+
+<div class="project">
+<h3>Hotel DPGU Website</h3>
+<p>A hotel website design with feedback and booking system.</p>
+<a class="download" href="#" download>Download Project</a>
+</div>
+
+<div class="project">
+<h3>Library Management Website</h3>
+<p>A website for managing books, login and registration.</p>
+<a class="download" href="#" download>Download Project</a>
+</div>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>A personal portfolio website showcasing my skills and projects.</p>
+<a class="download" href="#" download>Download Project</a>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+
+<form>
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message"></textarea><br>
+<button type="submit">Send</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Roshan Neharkar | Resume Website</p>
+</footer>
+
+</div>
+
+<script>
+function enterSite(){
+document.getElementById("enterPage").style.display="none";
+document.getElementById("mainPage").style.display="block";
+}
+</script>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
